@@ -59,5 +59,3 @@ This violates privacy not by stealing the data itself, but by **revealing the re
 This isn't about stealing data - it's about **inferring relationships** that should remain private. In an era of increasing data privacy regulations and consumer awareness, this represents a fundamental threat to trustworthy AI systems.  
 
 ---
-
-*Return to [main README](../README.md)*
